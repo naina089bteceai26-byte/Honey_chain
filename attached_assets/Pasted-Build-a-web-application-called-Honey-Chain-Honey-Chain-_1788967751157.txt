@@ -1,0 +1,79 @@
+Build a web application called "Honey Chain".
+
+Honey Chain is a blockchain-based honey traceability and smart beekeeping management system for the Smart India Hackathon.
+
+The application should have a modern, professional, clean design related to honey and beekeeping.
+
+Main features:
+
+1. BEEKEEPER DASHBOARD
+- Beekeeper registration and login
+- Dashboard showing total hives, active hives, honey production and alerts
+- Add and manage bee hives
+- Each hive should have a unique Hive ID
+- Store hive location, colony information and hive status
+- Show temperature, humidity, hive weight and other hive-health information
+- Record hive inspections
+
+2. HONEY HARVEST
+- Create a honey harvest record
+- Select Hive ID
+- Record harvest date, location, quantity and floral source
+- Automatically create a unique Honey Batch ID
+
+3. HONEY TRACEABILITY
+Show the complete journey of each honey batch:
+Hive → Harvest → Processing → Quality Testing → Packaging → Distribution → Consumer
+
+4. QR CODE
+- Generate a QR code for every honey batch
+- The QR code should open a public traceability page
+- The consumer should be able to scan the QR code and see the honey batch journey
+
+5. CONSUMER VERIFICATION
+Create a public page where consumers can enter a Batch ID or scan a QR code.
+Show:
+- Batch ID
+- Hive ID
+- Harvest date
+- Harvest location
+- Floral source
+- Quantity
+- Processing details
+- Laboratory quality results
+- Packaging information
+- Complete traceability timeline
+- Blockchain verification status
+
+6. SMART BEEKEEPING
+Create a hive-monitoring section showing:
+- Temperature
+- Humidity
+- Hive weight
+- Battery status
+- Hive health
+- Alerts
+Use realistic sample data for now.
+
+7. HONEY YIELD PREDICTION
+Create a section showing predicted honey yield using sample data.
+Use a placeholder prediction system for now; we will connect a real Python machine-learning model later.
+
+8. PROCESSOR
+Create a processor section where processors can view available honey batches and update processing status.
+
+9. LAB QUALITY TESTING
+Create a laboratory section where quality-test information can be added to a honey batch.
+
+10. COMMUNITY
+Create a simple beekeeper community section for sharing updates and information.
+
+IMPORTANT:
+For the first version, use sample/mock data and browser storage where necessary.
+Make the application fully interactive.
+Create a responsive dashboard that works on desktop and mobile.
+Use a professional honey/beekeeping visual style.
+Do NOT pretend blockchain transactions are real yet. Create the blockchain integration as a clearly marked module that we will implement later.
+
+Build the frontend first with HTML, CSS and JavaScript.
+Organize the project cleanly so that we can later connect a Python FastAPI backend, PostgreSQL database and blockchain smart contract.
